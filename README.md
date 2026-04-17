@@ -23,9 +23,9 @@ This repository is a central hub for all my algorithmic solutions. I tackle prob
 | Platform | Profile Link | Status |
 | :--- | :--- | :--- |
 | **LeetCode** | [sadekulislam-dev](https://leetcode.com/u/sadekulislam-dev/) | Active 🟢 |
-| **HackerRank** | [sadik-profile](#) | Exploring 🟡 |
-| **Beecrowd** | [sadik-profile](#) | Exploring 🟡 |
-| **Codeforces** | [sadik-profile](#) | Upcoming ⚪ |
+| **HackerRank** | [sadekul_me](https://www.hackerrank.com/profile/sadekul_me) | Active 🟢 |
+| **Beecrowd** | [sadekul-me](https://judge.beecrowd.com/en/profile/1208161) | Active 🟢 |
+| **Codeforces** | [sadekul_islam](https://codeforces.com/profile/sadekul_islam) | Active 🟢 |
 
 ---
 
